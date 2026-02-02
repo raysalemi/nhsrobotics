@@ -49,7 +49,7 @@ def get_turn_adjustment(left_val, center_val, right_val):
     
     # WORK: Step 4: Calculate the `centroid` by dividing `sum_values` by `sum_weight`.
 
-    # WORK: Step 5: Calculate the final `error` using the formula: `2 - centroid`.
+    # WORK: Step 5: Calculate the final `error` using the formula: `centroid - 2`.
     # WORK: Then, multiply the `error` by `KP` and `return` the result.
 
     return 0 # WORK: Remove this line once your algorithm is complete.
