@@ -30,12 +30,12 @@ SEARCH_SPEED = 20
 
 # Maneuver Configuration - Tuned for a quicker race
 # NOTE: Negative values turn the robot RIGHT, Positive values turn LEFT.
-AVOID_TURN_1 = -90 # First turn RIGHT, away from the line
+AVOID_TURN_1 = 90  # First turn LEFT, away from the line
 AVOID_STRAIGHT_1 = 15
-AVOID_TURN_2 = 90  # Turn LEFT to be parallel
+AVOID_TURN_2 = -90 # Turn RIGHT to be parallel
 AVOID_STRAIGHT_2 = 25
-AVOID_TURN_3 = 90  # Turn LEFT again to head back towards the line
-ALIGN_TURN = -70   # Final turn RIGHT to align with the line
+AVOID_TURN_3 = -90 # Turn RIGHT again to head back towards the line
+ALIGN_TURN = 70    # Final turn LEFT to align with the line
 
 # --- Helper Functions ---
 def get_turn_adjustment(left_val, center_val, right_val):
